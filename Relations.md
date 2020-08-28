@@ -18,3 +18,22 @@ class User extends Model
     }
 }
 ```
+- We also need to define the inverse of the relationship as one user can have many meetings. This means that we have to define the `users` method on the `Meeting` model:
+```php
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Role extends Model
+{
+    /**
+     * The users that belong to the role.
+     */
+    public function users()
+    {
+        return $this->belongsToMany('App\User');
+    }
+}
+```
