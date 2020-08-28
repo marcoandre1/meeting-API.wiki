@@ -4,4 +4,5 @@ Here I will explain how to build a simple API for meeting purposes with Laravel 
 ## Index
 1. [Setup the project](https://github.com/marcoandre1/meeting-API/wiki/Setup-process)
 2. [Connecting to database](https://github.com/marcoandre1/meeting-API/wiki/Database-connection)
-3. [Add controllers]()
+3. [Add controllers](https://github.com/marcoandre1/meeting-API/wiki/Resource-controllers)
+4. [Add routes]()
