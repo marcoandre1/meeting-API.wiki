@@ -26,10 +26,10 @@ namespace App;
 
 use Illuminate\Database\Eloquent\Model;
 
-class Role extends Model
+class Meeting extends Model
 {
     /**
-     * The users that belong to the role.
+     * The users that belong to the meeting.
      */
     public function users()
     {
