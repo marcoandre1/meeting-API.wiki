@@ -8,4 +8,4 @@ Here I will explain how to build a simple API for meeting purposes with Laravel 
 4. [Add routes](https://github.com/marcoandre1/meeting-API/wiki/Routing)
 5. [Add migration files and meeting model](https://github.com/marcoandre1/meeting-API/wiki/Migrations-and-model)
 6. [Add relations](https://github.com/marcoandre1/meeting-API/wiki/Relations)
-7. [Authentication with Sanctum]()
+7. [Authentication with Sanctum](https://github.com/marcoandre1/meeting-API/wiki/Sanctum-API-Token-Authentication)
