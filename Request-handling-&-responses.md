@@ -17,7 +17,7 @@ return response()->json([
     ]
 ], 200);
 ```
-- For more info on responses, check the official [documentation](https://laravel.com/docs/7.x/responses).
+- For more info, see [responses](https://laravel.com/docs/7.x/responses).
 - To **validate** data, use the `validate` method provided by the `Illuminate\Http\Request` object. If the validation rules pass, your code will keep executing normally; however, if validation fails, an exception will be thrown and the proper error response will automatically be sent back to the user.
 ```php
 /**
@@ -51,3 +51,4 @@ $request->validate([
     'author.description' => 'required',
 ]);
 ```
+- For more info, see [validation](https://laravel.com/docs/7.x/validation)
