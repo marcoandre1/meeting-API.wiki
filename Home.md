@@ -1,5 +1,5 @@
 # Welcome to the meeting-API wiki!
-Here I will explain how to build a simple API for meeting purposes with Laravel 7. This project is _based_ on the pluralsight course **RESTful web services with PHP and Laravel** by _Maximilian Schwarzmüller_.
+Here I will explain how to build a simple API for meeting purposes with Laravel 7 on windows 10 using Homestead. This project is _based_ on the pluralsight course **RESTful web services with PHP and Laravel** by _Maximilian Schwarzmüller_.
 
 ## Index
 1. [Setup the project](https://github.com/marcoandre1/meeting-API/wiki/Setup-process)
