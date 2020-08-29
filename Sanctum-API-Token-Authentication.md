@@ -20,7 +20,7 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 ```
-- **Homwever**, it is more convenient to specify middleware within your controller's constructor (see [controller middleware](https://laravel.com/docs/7.x/controllers#controller-middleware)):
+- **However**, it is more convenient to specify middleware within your controller's constructor (see [controller middleware](https://laravel.com/docs/7.x/controllers#controller-middleware)):
 ```php
 class UserController extends Controller
 {
