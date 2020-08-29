@@ -9,3 +9,30 @@ Here I will explain how to build a simple API for meeting purposes with Laravel 
 5. [Add migration files and meeting model](https://github.com/marcoandre1/meeting-API/wiki/Migrations-and-model)
 6. [Add relations](https://github.com/marcoandre1/meeting-API/wiki/Relations)
 7. [Authentication with Sanctum](https://github.com/marcoandre1/meeting-API/wiki/Sanctum-API-Token-Authentication)
+
+> **Note**: to enable **cors** you will need to add a third party package. Take a look at the question in [Stackoverflow](https://stackoverflow.com/questions/55346154/how-to-enable-cors-in-laravel).
+
+## Meeting Scheduler API
+The idea of this project, is to design and structure a RESTful service where users can create, update, and delete meetings. Users should be able to register and unregister for any created meetings. Finally, it should be possible to retrieve a list of all meetings and info about an individual meeting.
+
+### Meeting Scheduler: Requests & Responses
+- To implement this functionnalities, we will need the following actions:
+
+| Authentication required                                                   | No authentication required                                 |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| **Create Meeting** _(POST)_ to `/api/v1/meeting`:                         | **Create User** _(POST)_ to `/api/v1/user`:                |
+| - Receive: Title, Description, Time, User ID                              | - Receive: First name, Last name, e-mail, password         |
+| - Send: Message, Summary, Meeting URL, Participants                       | - Send: Message, Summary                                   |
+| **Update Meeting** _(PATCH)_ to `/api/v1/meeting`:                        | **Get List of all Meetings** _(GET)_ to `/api/v1/meeting`: |
+| - Receive: Title, Description, Time Meeting ID, User ID                   | - Receive: (no data)                                       |
+| - Send: Message, Summary, Meeting URL, Participants                       | - Send: Meetings info, Links to individual Meetings        |
+| **Delete Meeting** _(DELETE)_ to `/api/v1/meeting`:                       | **Get Data about individual Meeting** _(GET)_ to `/api/v1/meeting`: |
+| - Receive: Meeting ID, User ID                                            | - Receive: Meeting ID                                      |
+| - Send: Message                                                           | - Send: Meeting info, Link to list of meetings             |
+| **Register for Meeting** _(POST)_ to `/api/v1/meeting/registration`:      | **User signin** _(POST)_ to `/api/v1/user/signin`:         |
+| - Receive: User ID, Meeting ID                                            | - Receive: e-mail, password                                |
+| - Send: Message, User info, Meeting info, Unregistration link             | - Send: token (Sanctum)                                    |
+| **Unregister from Meeting** _(DELETE)_ to `/api/v1/meeting/registration`: |
+| - Receive: User ID, Meeting ID                                            |
+| - Send: Message, User info, Meeting info, Registration link               |
+
