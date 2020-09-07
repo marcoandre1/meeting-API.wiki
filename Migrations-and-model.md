@@ -27,18 +27,41 @@ users
 
 meetings
     id - integer
-    name - string
+    time - dateTime
+    title - string
+    description - text
 
 meeting_user
+    id - integer
     user_id - integer
     meeting_id - integer
 ```
 
 ## Demo
+- Create the `Meeting` model and the migration files:
 ```console
 vagrant@meeting-api:~/code$ php artisan make:model Meeting -m
 vagrant@meeting-api:~/code$ php artisan make:migration create_meeting_user_table
 ```
+- You do not need to modify the `users` migration file, use default.
+- Modify the `meetings` migration file as follow:
+```php
+Schema::create('meetings', function (Blueprint $table) {
+    $table->id();
+    $table->timestamps();
+    $table->dateTime('time');
+    $table->string('title');
+    $table->text('description');
+});
+```
+- Modify the `meeting_user` migration file as follow:
+```php
+Schema::create('meeting_user', function (Blueprint $table) {
+    $table->id();
+    $table->timestamps();
+    $table->integer('meeting_id');
+    $table->integer('user_id');
+});
 - Create the database tables:
 ```console
 vagrant@meeting-api:~/code$ php artisan migrate
