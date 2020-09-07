@@ -1,5 +1,8 @@
-- We need to add [relationships](https://laravel.com/docs/7.x/eloquent-relationships) using the **Eloquent ORM**.
-- In the `User` model, we need to specify that one meeting can be associated with many users. We do this by using a [Many To Many](https://laravel.com/docs/7.x/eloquent-relationships#many-to-many) relationship. Many-to-many relationships are defined by writing a method that returns the result of the `belongsToMany` method:
+## Eloquent relationships
+Database tables are often related to one another. For example, a blog post may have many comments, or an order could be related to the user who placed it. [Eloquent](https://laravel.com/docs/7.x/eloquent-relationships) makes managing and working with these relationships easy, and supports several different types of relationships.
+
+## Many-to-many relationship
+- In the `User` model, we need to specify that one meeting can be associated with many users. We do this by using a [Many-to-many](https://laravel.com/docs/7.x/eloquent-relationships#many-to-many) relationship. Many-to-many relationships are defined by writing a method that returns the result of the `belongsToMany` method:
 ```php
 <?php
 
