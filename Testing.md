@@ -23,7 +23,7 @@
     "password": "qwerty"
 }
 ```
-> Example for meeting creation at `http://homestead.test/api/v1/meeting`:
+> Example for meeting creation at `http://homestead.test/api/v1/meeting` _(Bearer token needed)_:
 ```json
 {
     "title": "Meeting",
