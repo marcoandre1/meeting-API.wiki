@@ -62,6 +62,7 @@ Schema::create('meeting_user', function (Blueprint $table) {
     $table->integer('meeting_id');
     $table->integer('user_id');
 });
+```
 - Create the database tables:
 ```console
 vagrant@meeting-api:~/code$ php artisan migrate
