@@ -1,8 +1,11 @@
+## HTTP Requests
 - When sending JSON requests to your application, you may access the JSON data via the `input` method as long as the `Content-Type` header of the request is properly set to `application/json`. You may even use "dot" syntax to dig into JSON arrays:
 ```php
 $name = $request->input('user.name');
 ```
 - For more info, see [requests](https://laravel.com/docs/7.x/requests).
+
+## HTTP Responses
 - The `json` method will automatically set the `Content-Type` header to `application/json`, as well as convert the given array to JSON using the `json_encode` PHP function:
 ```php
 return response()->json([
@@ -18,6 +21,8 @@ return response()->json([
 ], 200);
 ```
 - For more info, see [responses](https://laravel.com/docs/7.x/responses).
+
+## Validation
 - To **validate** data, use the `validate` method provided by the `Illuminate\Http\Request` object. If the validation rules pass, your code will keep executing normally; however, if validation fails, an exception will be thrown and the proper error response will automatically be sent back to the user.
 ```php
 /**
