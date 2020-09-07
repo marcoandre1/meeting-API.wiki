@@ -1,4 +1,17 @@
-### Create migrations
+## Defining Models
+The easiest way to create a model instance is using the `make:model` [Artisan command](https://laravel.com/docs/7.x/artisan):
+
+> php artisan make:model Flight
+
+If you would like to generate a [database migration](https://laravel.com/docs/7.x/migrations) when you generate the model, you may use the `--migration` or `-m` option:
+
+> php artisan make:model Flight --migration
+
+> php artisan make:model Flight -m
+
+- For more info, see [eloquent](https://laravel.com/docs/7.x/eloquent)
+
+## Demo
 ```console
 vagrant@meeting-api:~/code$ php artisan make:model Meeting -m
 vagrant@meeting-api:~/code$ php artisan make:migration create_meeting_user_table
