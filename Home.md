@@ -6,9 +6,9 @@ Here I will explain how to build a simple API for meeting purposes with Laravel 
 2. [Connecting to database](https://github.com/marcoandre1/meeting-API/wiki/Database-connection)
 3. [Add controllers](https://github.com/marcoandre1/meeting-API/wiki/Resource-controllers)
 4. [Add routes](https://github.com/marcoandre1/meeting-API/wiki/Routing)
-5. [Requests and responses](https://github.com/marcoandre1/meeting-API/wiki/Request-handling-&-responses)
-6. [Add migration files and meeting model](https://github.com/marcoandre1/meeting-API/wiki/Migrations-and-model)
-7. [Add relations](https://github.com/marcoandre1/meeting-API/wiki/Relations)
+5. [Add models and migration files](https://github.com/marcoandre1/meeting-API/wiki/Migrations-and-model)
+6. [Add relations](https://github.com/marcoandre1/meeting-API/wiki/Relations)
+7. [Requests and responses](https://github.com/marcoandre1/meeting-API/wiki/Request-handling-&-responses)
 8. [Authentication with Sanctum](https://github.com/marcoandre1/meeting-API/wiki/Sanctum-API-Token-Authentication)
 
 > **Note**: to enable **cors** you will need to add a third party package. Take a look at the question in [Stackoverflow](https://stackoverflow.com/questions/55346154/how-to-enable-cors-in-laravel).
