@@ -7,5 +7,5 @@
 6. [Add relations](https://github.com/marcoandre1/meeting-API/wiki/Relations)
 7. [Add mass assignment for Meeting model](https://github.com/marcoandre1/meeting-API/wiki/Mass-assignment)
 8. [Requests and responses](https://github.com/marcoandre1/meeting-API/wiki/Request-handling-&-responses)
-9. [Authentication with Sanctum](https://github.com/marcoandre1/meeting-API/wiki/Sanctum-API-Token-Authentication)
-10. [Stateless authentication](https://github.com/marcoandre1/meeting-API/wiki/Authentication)
+9. [Stateless authentication](https://github.com/marcoandre1/meeting-API/wiki/Authentication)
+10. [Authentication with Sanctum](https://github.com/marcoandre1/meeting-API/wiki/Sanctum-API-Token-Authentication)
