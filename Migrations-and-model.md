@@ -19,6 +19,22 @@ To run all of your outstanding migrations, execute the `migrate` Artisan command
 > If you are using the [Homestead virtual machine](https://laravel.com/docs/7.x/homestead), you should run this command from within your virtual machine.
 - For more info, see [migrations](https://laravel.com/docs/7.x/migrations#running-migrations)
 
+## Table structure
+To define the [Many-to-many](https://laravel.com/docs/7.x/eloquent-relationships#many-to-many) relationship, three database tables are needed: `users`, `meetings`, and `meeting_user`. The `meeting_user` table is derived from the alphabetical order of the related model names, and contains the `user_id` and `meeting_id` columns:
+```
+users
+    id - integer
+    name - string
+
+meetings
+    id - integer
+    name - string
+
+meeting_user
+    user_id - integer
+    meeting_id - integer
+```
+
 ## Demo
 ```console
 vagrant@meeting-api:~/code$ php artisan make:model Meeting -m
