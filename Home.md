@@ -39,3 +39,6 @@ The idea of this project, is to design and structure a RESTful service where use
 | - Receive: User ID, Meeting ID                                            |
 | - Send: Message, User info, Meeting info, Registration link               |
 
+### PhpStorm (optional)
+Before you start working with Laravel, make sure that either the Laravel (free) or Laravel Idea (paid) plugins are installed and enabled. Both plugins additionally require installing the Laravel IDE helper tool. See [Laravel - Help | PhpStorm](https://www.jetbrains.com/help/phpstorm/laravel.html) for more info
+
