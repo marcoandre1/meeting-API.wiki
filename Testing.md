@@ -1,10 +1,12 @@
 **Finally, you can test the application!**
 - In postman, be sure to include the `Bearer token` when needed.
 - To avoid errors, the `Headers` must always contain:
+
 | Key              | Value            |
 |:---------------- |:---------------- |
 | Content-Type     | application/json |
 | X-Requested-With | XMLHttpRequest   |
+
 - Be sure to always provide the requested `Body`:
 > Example for user registration at `http://homestead.test/api/v1/user`:
 ```json
